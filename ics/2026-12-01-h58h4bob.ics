@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//earth-ears-ensemble--diy--1---from-no-score--to-some-sort-of-score//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:h58h4bob8eohav5kjsbmcvs0lc
+DTSTART;TZID=Europe/Helsinki:20261201T190000
+DTEND;TZID=Europe/Helsinki:20261201T200000
+SUMMARY:Earth Ears Ensemble: DIY #1 / From no score, to some sort of score
+DESCRIPTION:Toinen Kerros
+LOCATION:Nokiantie 2-4
+URL:https://experimentalsoundingfinland.github.io/2026/12/01/h58h4bob.html
+END:VEVENT
+END:VCALENDAR

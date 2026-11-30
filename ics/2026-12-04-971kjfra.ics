@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//juho-laitinen--sellonsoittoa-ja-gl-gi-//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:971kjfrar13vsbd69n8eskj8r8
+DTSTART;TZID=Europe/Helsinki:20261204T190000
+DTEND;TZID=Europe/Helsinki:20261204T210000
+SUMMARY:JUHO LAITINEN: SELLONSOITTOA JA GLÖGIÄ
+DESCRIPTION:Asbestos Art Space
+LOCATION:Kristianinkatu 16
+URL:https://experimentalsoundingfinland.github.io/2026/12/04/971kjfra.html
+END:VEVENT
+END:VCALENDAR
