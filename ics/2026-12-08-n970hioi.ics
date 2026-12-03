@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//-in-visible---livia-schweizer---sergio-castrill-n-duo//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:n970hioi4h61fr4v9jeu21i4a4
+DTSTART;TZID=Europe/Helsinki:20261208T180000
+DTEND;TZID=Europe/Helsinki:20261208T185000
+SUMMARY:(in)visible / Livia Schweizer & Sergio Castrillón duo
+DESCRIPTION:Forum BOx
+LOCATION:Ruoholahdenranta 3 A 00180 Helsinki
+URL:https://experimentalsoundingfinland.github.io/2026/12/08/n970hioi.html
+END:VEVENT
+END:VCALENDAR
