@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mhon---songs-in-experiment-and-silence//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:n8kg2fbl22sr7q35gh3r8ql29k
+DTSTART;TZID=Europe/Helsinki:20261210T180000
+DTEND;TZID=Europe/Helsinki:20261210T200000
+SUMMARY:Mhon : Songs in Experiment and Silence
+DESCRIPTION:KONSTI
+LOCATION:Satakunnankatu 1, 78300 Varkaus
+URL:https://experimentalsoundingfinland.github.io/2026/12/10/n8kg2fbl.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mhon---songs-in-experiment-and-silence//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:1k9c39a0d9e6moo82dbgoaefdo
+DTSTART;TZID=Europe/Helsinki:20261217T200000
+DTEND;TZID=Europe/Helsinki:20261217T220000
+SUMMARY:Mhon : Songs in Experiment and Silence
+DESCRIPTION:Tehdas Teatteri
+LOCATION:Kulttuuritehdas Manilla, Itäinen Rantakatu 64b
+URL:https://experimentalsoundingfinland.github.io/2026/12/17/1k9c39a0.html
+END:VEVENT
+END:VCALENDAR
