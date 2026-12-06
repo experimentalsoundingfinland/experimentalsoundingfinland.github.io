@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//julkkarit--offices---humans---siivouksen-mestarit//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:t3nesg2p1gju43ij6hcj7h5he8
+DTSTART;TZID=Europe/Helsinki:20261219T180000
+DTEND;TZID=Europe/Helsinki:20261219T200000
+SUMMARY:Julkkarit: Offices & Humans - Siivouksen mestarit
+DESCRIPTION:El Fant
+LOCATION:Katariinankatu 3
+URL:https://experimentalsoundingfinland.github.io/2026/12/19/t3nesg2p.html
+END:VEVENT
+END:VCALENDAR
