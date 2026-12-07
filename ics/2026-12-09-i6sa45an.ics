@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//live--oiro-pena//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:i6sa45annu4vn88sae38jmipcs
+DTSTART;TZID=Europe/Helsinki:20261209T183000
+DTEND;TZID=Europe/Helsinki:20261209T200000
+SUMMARY:Live: Oiro Pena
+DESCRIPTION:Tapanilan kirjasto (Tapanila library)
+LOCATION:Hiidenkiventie 21, 00730 Helsinki
+URL:https://experimentalsoundingfinland.github.io/2026/12/09/i6sa45an.html
+END:VEVENT
+END:VCALENDAR
