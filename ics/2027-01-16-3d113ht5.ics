@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//let-s-get-waved--levinsky--toiset-kasvot--punto-oscuro-djs//NONSGML v1.0//EN
+BEGIN:VEVENT
+UID:3d113ht5u6h03intgj9rooj9fo
+DTSTART;TZID=Europe/Helsinki:20270116T190000
+DTEND;TZID=Europe/Helsinki:20270116T233000
+SUMMARY:Let's Get Waved: Levinsky, Toiset Kasvot, Punto Oscuro DJs
+DESCRIPTION:Kulttuuritehdas Vernissa
+LOCATION:Tikkurilantie 36, Vantaa
+URL:https://experimentalsoundingfinland.github.io/2027/01/16/3d113ht5.html
+END:VEVENT
+END:VCALENDAR
